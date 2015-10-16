@@ -1,4 +1,4 @@
-In order to build the engine (building is explained in [[Build - from source]]), you need the following packages installed:
+In order to build the engine (building is explained in [[Build from source]]), you need the following packages installed:
 * DirectX
 * SDL
 * Glee
