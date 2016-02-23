@@ -1,0 +1,1 @@
+While creating your game with Crafter 2D, you will probably be spending quite some time with the Crafter Workshop. In this editor you create the worlds and write the behavior of your actors.
