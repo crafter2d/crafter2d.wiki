@@ -1,0 +1,1 @@
+The **Gen** tool can be used to generate all kinds of files. It is for example used by the Crafter Workshop to generate new script files.
